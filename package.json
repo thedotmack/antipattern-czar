@@ -1,0 +1,30 @@
+{
+  "name": "antipattern-czar",
+  "version": "1.0.0",
+  "description": "Error handling anti-pattern detector for TypeScript projects. Finds silent failures, empty catches, and debugging nightmares.",
+  "bin": {
+    "antipattern-czar": "detect-antipatterns.ts"
+  },
+  "type": "module",
+  "keywords": [
+    "typescript",
+    "linter",
+    "error-handling",
+    "anti-pattern",
+    "try-catch",
+    "static-analysis",
+    "code-quality"
+  ],
+  "author": "thedotmack",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thedotmack/antipattern-czar.git"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "files": [
+    "detect-antipatterns.ts"
+  ]
+}
